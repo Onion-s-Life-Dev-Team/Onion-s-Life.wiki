@@ -1,0 +1,4 @@
+-Onion's Life was created in Madison, Wisconsin
+-It was created in Kaboom.js on Replit
+-Made by a small team of around 5 people
+-At some point was a game on the Google Play Store, which is why if you play on a touchscreen device, you can use the Legacy mobile controls
